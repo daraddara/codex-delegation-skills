@@ -28,6 +28,7 @@ Gemini/Vertex calls send selected file contents outside the local workspace. Bef
 - Do not proceed on vague approval such as "use Gemini" or "go ahead" when private data export is involved.
 - Accept approval only when it clearly names the private data scope, for example: `You may send private repo files design/roadmap.md, design/level-design.md, and design/prototype-plan.md to Gemini for third-party review.`
 - If the user refuses or does not answer, skip Gemini delegation and continue with local Codex analysis.
+- If Codex or tenant policy blocks private workspace data export even after user approval, do not retry or bypass the policy. Fall back to local Codex analysis, or ask for a sanitized/public subset that can be sent externally.
 - Never include `.env`, secrets, credentials, private keys, tokens, or unrelated private directories even with broad approval.
 
 ## Do Not Use

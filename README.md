@@ -107,6 +107,8 @@ This checks required skill files, Python syntax for bundled scripts, and acciden
 
 These skills are designed for bounded delegation. External AI calls may send selected file contents outside the local workspace. Keep scopes narrow, request explicit approval for private repository data, and never send secrets.
 
+Even with explicit user approval, Codex or tenant policy may block private workspace data export before the wrapper runs. In that case, the Gemini delegation cannot be used for those files. Fall back to local Codex analysis, or provide a sanitized/public subset that is allowed to be sent externally.
+
 `delegate-to-gemini-agent-bridge` is read-only from Codex's perspective: Gemini is asked for advice, not asked to modify files. Codex remains responsible for verifying findings against local source files and tests.
 
 ## License
