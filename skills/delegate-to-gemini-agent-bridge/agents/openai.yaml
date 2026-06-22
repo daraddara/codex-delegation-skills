@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate to Gemini Agent Bridge"
+  short_description: "Delegate bounded read-only analysis to gemini-agent-bridge."
+  default_prompt: "Use gemini-agent-bridge for a bounded second opinion on selected local files."
